@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Fundación Mendez Servicios | Contacto</title>
+  <meta
+    name="description"
+    content="Contacta con Fundación Mendez Servicios por correo electrónico o WhatsApp y consulta nuestro simulador de crédito informativo."
+  />
+  <meta name="theme-color" content="#145343" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+
+  <style>
+    :root {
+      --cream: #f5efe3;
+      --cream-dark: #eee4d2;
+      --green: #145343;
+      --green-dark: #103e34;
+      --gold: #e5b944;
+      --orange: #c9573d;
+      --text: #183c34;
+      --muted: #718079;
+      --white: #fffdf9;
+      --border: #e2ddd1;
+      --shadow: 0 22px 45px rgba(36, 54, 45, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--cream);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      width: min(1098px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    /* =========================
+       EN-TÊTE
+    ========================== */
+    .site-header {
+      min-height: 112px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .social-links {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .social-link {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(20, 83, 67, 0.12);
+      border-radius: 12px;
+      background: var(--white);
+      color: var(--green);
+      box-shadow: 0 4px 12px rgba(36, 54, 45, 0.08);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .social-link:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 7px 16px rgba(36, 54, 45, 0.15);
+    }
+
+    .social-icon {
+      width: 20px;
+      height: 20px;
+      display: block;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 52px;
+      height: 52px;
+      flex: 0 0 52px;
+      display: grid;
+      place-items: center;
+      border-radius: 16px;
+      background: var(--green);
+      color: white;
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      box-shadow: 0 7px 0 var(--gold);
+    }
+
+    .brand-text strong {
+      display: block;
+      color: var(--green-dark);
+      font-size: 14px;
+      line-height: 1.2;
+    }
+
+    .brand-text span {
+      display: block;
+      margin-top: 5px;
+      color: var(--green);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+    }
+
+    .direct-link {
+      padding: 10px 17px;
+      border-radius: 30px;
+      background: #f1e4c8;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 700;
+      transition: 0.25s ease;
+    }
+
+    .direct-link:hover {
+      background: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    /* =========================
+       CARTE PRINCIPALE
+    ========================== */
+    .contact-card {
+      display: grid;
+      grid-template-columns: 46% 54%;
+      min-height: 836px;
+      overflow: hidden;
+      border: 1px solid #d9d3c5;
+      border-radius: 31px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    /* =========================
+       PANNEAU GAUCHE
+    ========================== */
+    .intro-panel {
+      position: relative;
+      overflow: hidden;
+      padding: 48px 46px 44px;
+      background: var(--green);
+      color: white;
+    }
+
+    .intro-panel::before {
+      content: "";
+      position: absolute;
+      top: -48px;
+      right: -22px;
+      width: 126px;
+      height: 126px;
+      border: 22px solid var(--gold);
+      border-radius: 50%;
+    }
+
+    .intro-panel::after {
+      content: "";
+      position: absolute;
+      left: -34px;
+      bottom: -40px;
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      background: var(--orange);
+    }
+
+    .eyebrow {
+      position: relative;
+      z-index: 1;
+      margin-bottom: 24px;
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 1.7px;
+    }
+
+    .intro-title {
+      position: relative;
+      z-index: 1;
+      max-width: 430px;
+      color: white;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(44px, 4.1vw, 57px);
+      line-height: 1.06;
+      letter-spacing: -1.8px;
+    }
+
+    /* ...existing code... */
+
+.intro-text {
+  position: relative;
+  z-index: 1;
+  max-width: 410px;
+  margin-top: 28px;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 18px;
+  line-height: 1.42;
+}
+
+.visual-frame {
+  position: relative;
+  z-index: 1;
+  margin-top: 30px;
+  width: 100%;
+  height: 414px;
+  border: 2px solid var(--gold);
+  border-radius: 100px;
+}
+
+    /*
+      L'IMAGE EST DÉJÀ CONFIGURÉE ICI.
+      Le fichier "logo-fms.jpg" doit être placé
+      dans le même dossier que ce fichier index.html.
+    */
+    .visual-image {
+      position: relative;
+      inset: -1px 0 0 10px;
+      width: calc(100% - 10px);
+      height: 100%;
+      overflow: hidden;
+      border-radius: 100px;
+      background-color: #dbe6ea;
+      background-image: url("logo-fms.jpg");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.18);
+    }
+
+    /* =========================
+       PANNEAU DROIT
+    ========================== */
+    .form-panel {
+      padding: 48px 45px 43px;
+      background: var(--white);
+    }
+
+    .form-eyebrow {
+      margin-bottom: 15px;
+      color: var(--orange);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 1.8px;
+    }
+
+    .form-title {
+      color: var(--green-dark);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(38px, 3.7vw, 48px);
+      line-height: 1.03;
+      letter-spacing: -1.5px;
+    }
+
+    .form-description {
+      max-width: 500px;
+      margin-top: 20px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.42;
+    }
+
+    .contact-section {
+      margin-top: 31px;
+    }
+
+    .section-label {
+      margin-bottom: 15px;
+      color: var(--green);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 1.6px;
+    }
+
+    .email-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .contact-button {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      min-height: 83px;
+      padding: 15px 18px;
+      border: 1px solid var(--border);
+      border-radius: 17px;
+      background: rgba(255, 253, 249, 0.82);
+      box-shadow: 0 2px 0 rgba(30, 58, 48, 0.03);
+      transition: 0.25s ease;
+    }
+
+    .contact-button:hover {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+      box-shadow: 0 9px 20px rgba(43, 62, 52, 0.08);
+    }
+
+    .contact-icon {
+      width: 42px;
+      height: 42px;
+      flex: 0 0 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 13px;
+      background: #f4e8cb;
+      color: var(--green);
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .contact-content {
+      min-width: 0;
+    }
+
+    .contact-content small {
+      display: block;
+      margin-bottom: 7px;
+      color: #7d8780;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .contact-content strong {
+      display: block;
+      overflow-wrap: anywhere;
+      color: var(--green);
+      font-size: 15px;
+      text-decoration: underline;
+      text-decoration-color: var(--gold);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 5px;
+    }
+
+    /* =========================
+       BOUTONS WHATSAPP
+    ========================== */
+    .whatsapp-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 11px;
+    }
+
+    .whatsapp-button {
+      display: flex;
+      min-height: 107px;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: space-between;
+      padding: 17px 18px;
+      border-radius: 17px;
+      color: white;
+      transition: 0.25s ease;
+    }
+
+    .whatsapp-button:hover {
+      transform: translateY(-3px);
+      filter: brightness(1.06);
+    }
+
+    .whatsapp-button.primary {
+      background: var(--green);
+    }
+
+    .whatsapp-button.secondary {
+      background: var(--orange);
+    }
+
+    .whatsapp-symbol {
+      width: 29px;
+      height: 29px;
+      display: grid;
+      place-items: center;
+      border: 2px solid rgba(255, 255, 255, 0.6);
+      border-radius: 50%;
+      font-size: 17px;
+    }
+
+    .whatsapp-number {
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+    }
+
+    .note {
+      margin-top: 30px;
+      padding: 13px 15px;
+      border-left: 4px solid var(--gold);
+      border-radius: 12px;
+      background: #f5efe3;
+      color: #758078;
+      font-size: 13px;
+      line-height: 1.32;
+    }
+
+    .note strong {
+      color: var(--green);
+    }
+
+    /* =========================
+       PIED DE PAGE
+    ========================== */
+    .site-footer {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr auto;
+      align-items: center;
+      gap: 26px;
+      margin: 44px 0 28px;
+      padding: 25px 28px;
+      border-radius: 20px;
+      background: var(--green-dark);
+      color: rgba(255, 255, 255, 0.74);
+      font-size: 12px;
+    }
+
+    .footer-brand strong {
+      display: block;
+      margin-bottom: 6px;
+      color: white;
+      font-size: 14px;
+    }
+
+    .footer-brand span {
+      line-height: 1.5;
+    }
+
+    .footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+    }
+
+    .footer-nav a {
+      color: rgba(255, 255, 255, 0.88);
+      transition: color 0.2s ease;
+    }
+
+    .footer-nav a:hover {
+      color: var(--gold);
+    }
+
+    .footer-social {
+      justify-content: flex-end;
+    }
+
+    .footer-social .social-link {
+      border-color: rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.1);
+      color: white;
+      box-shadow: none;
+    }
+
+    .footer-social .social-link:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* =========================
+       ADAPTATION TABLETTE
+    ========================== */
+    @media (max-width: 850px) {
+      .site-header {
+        min-height: 105px;
+      }
+
+      .site-footer {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-social {
+        justify-content: flex-start;
+      }
+
+      .contact-card {
+        grid-template-columns: 1fr;
+        min-height: auto;
+      }
+
+      .intro-panel {
+        min-height: 690px;
+      }
+
+      .intro-title {
+        max-width: 570px;
+      }
+
+      .visual-frame {
+        right: 46px;
+        left: 46px;
+      }
+
+      .form-panel {
+        padding: 42px 32px;
+      }
+    }
+
+    /* =========================
+       ADAPTATION MOBILE
+    ========================== */
+    @media (max-width: 560px) {
+      .page {
+        width: min(100% - 24px, 430px);
+      }
+
+      .site-header {
+        min-height: auto;
+        flex-wrap: wrap;
+        padding: 20px 0;
+      }
+
+      .header-actions {
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .brand-mark {
+        width: 45px;
+        height: 45px;
+        flex-basis: 45px;
+        border-radius: 14px;
+      }
+
+      .brand-text strong {
+        font-size: 12px;
+      }
+
+      .brand-text span {
+        font-size: 8px;
+      }
+
+      .direct-link {
+        padding: 9px 11px;
+        font-size: 10px;
+      }
+
+      .intro-panel {
+        min-height: 635px;
+        padding: 36px 27px 32px;
+      }
+
+      .intro-title {
+        font-size: 43px;
+      }
+
+      .intro-text {
+        font-size: 15px;
+      }
+
+      .visual-frame {
+        right: 27px;
+        bottom: 31px;
+        left: 27px;
+        height: 295px;
+      }
+
+      .form-panel {
+        padding: 36px 23px;
+      }
+
+      .form-title {
+        font-size: 39px;
+      }
+
+      .whatsapp-list {
+        grid-template-columns: 1fr;
+      }
+
+      .whatsapp-button {
+        min-height: 90px;
+      }
+
+      .site-footer {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-top: 30px;
+        padding: 22px;
+      }
+
+      .footer-social {
+        justify-content: flex-start;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <!-- EN-TÊTE -->
+    <header class="site-header">
+      <a class="brand" href="#contacto" aria-label="Fundación Mendez Servicios">
+        <span class="brand-mark">FMS</span>
+
+        <span class="brand-text">
+          <strong>Fundación Mendez Servicios</strong>
+          <span>A TU SERVICIO 24/24 Y 7/7</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <div class="social-links" aria-label="Redes sociales">
+          <a class="social-link" href="https://www.tiktok.com/@serviciosmendez?_r=1&amp;_t=ZS-9C1mJPHSMza" target="_blank" rel="noopener noreferrer" aria-label="TikTok de Fundación Mendez Servicios" title="TikTok">
+            <svg class="social-icon" aria-hidden="true"><use href="#social-tiktok"></use></svg>
+          </a>
+          <a class="social-link" href="https://www.instagram.com/josefmspineda?gwpx=MWhpMDE2dnpoaHQz" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Fundación Mendez Servicios" title="Instagram">
+            <svg class="social-icon" aria-hidden="true"><use href="#social-instagram"></use></svg>
+          </a>
+          <a class="social-link" href="https://www.facebook.com/share/1A52TqNSQE/" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Fundación Mendez Servicios" title="Facebook">
+            <svg class="social-icon" aria-hidden="true"><use href="#social-facebook"></use></svg>
+          </a>
+        </div>
+        <a class="direct-link" href="Calculator/index.html">Hacer mi Solicitud</a>
+      </div>
+    </header>
+
+    <!-- CARTE PRINCIPALE -->
+    <main id="contacto" class="contact-card">
+
+      <!-- PARTIE GAUCHE -->
+      <section class="intro-panel">
+        <p class="eyebrow">HABLEMOS JUNTOS</p>
+
+        <h1 class="intro-title">
+          Una conversación puede cambiarlo todo.
+        </h1>
+
+        <p class="intro-text">
+          ¿Tienes una pregunta, una propuesta de colaboración o simplemente
+          quieres conversar? Contacta con Fundación Mendez Servicios por el
+          canal que prefieras.
+        </p>
+
+        <!-- L'IMAGE logo-fms.jpg EST AFFICHÉE ICI -->
+        <div class="visual-frame">
+          <div class="visual-image"></div>
+        </div>
+      </section>
+
+      <!-- PARTIE DROITE -->
+      <section class="form-panel">
+        <p class="form-eyebrow">CONTÁCTANOS</p>
+
+        <h2 class="form-title">Elige tu canal.</h2>
+
+        <p class="form-description">
+          Nuestro equipo está disponible por correo electrónico o directamente
+          por WhatsApp. Haz clic en una dirección o un número para comenzar tu
+          mensaje.
+        </p>
+
+        <!-- EMAILS -->
+        <section class="contact-section">
+          <h3 class="section-label">POR CORREO ELECTRÓNICO</h3>
+
+          <div class="email-list">
+
+            <a
+              class="contact-button"
+              href="mailto:fmsonlines@zohomail.com?subject=Solicitud%20de%20información%20-%20Fundación%20Mendez%20Servicios&body=Hola%2C%0A%0AQuisiera%20obtener%20más%20información%20sobre%20sus%20servicios.%0A%0AGracias."
+              aria-label="Écrire à fmsonlines@zohomail.com"
+            >
+              <span class="contact-icon" aria-hidden="true">✉</span>
+
+              <span class="contact-content">
+                <small>CORREO ELECTRÓNICO EUROPA</small>
+                <strong>fmsonlines@zohomail.com</strong>
+              </span>
+            </a>
+
+            <a
+              class="contact-button"
+              href="mailto:mendezfoundation08@gmail.com?subject=Solicitud%20de%20información%20-%20Fundación%20Mendez%20Servicios&body=Hola%2C%0A%0AQuisiera%20obtener%20más%20información%20sobre%20sus%20servicios.%0A%0AGracias."
+              aria-label="Écrire à mendezfoundation08@gmail.com"
+            >
+              <span class="contact-icon" aria-hidden="true">✉</span>
+
+              <span class="contact-content">
+                <small>CORREO ELECTRÓNICO AMÉRICA</small>
+                <strong>mendezfoundation08@gmail.com</strong>
+              </span>
+            </a>
+
+          </div>
+        </section>
+
+        <!-- WHATSAPP -->
+        <section class="contact-section">
+          <h3 class="section-label">POR WHATSAPP</h3>
+
+          <div class="whatsapp-list">
+
+            <a
+              class="whatsapp-button primary"
+              href="https://wa.me/18505659929?text=Hola%2C%20quisiera%20obtener%20más%20información%20sobre%20los%20servicios%20de%20Fundación%20Mendez%20Servicios."
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Écrire par WhatsApp au +1 850 565 9929"
+            >
+              <span class="whatsapp-symbol" aria-hidden="true">◔</span>AMÉRICA (Latino)
+              <span class="whatsapp-number">+1 850 565 9929</span>
+            </a>
+
+            <a
+              class="whatsapp-button secondary"
+              href="https://wa.me/351929261385?text=Hola%2C%20quisiera%20obtener%20más%20información%20sobre%20los%20servicios%20de%20Fundación%20Mendez%20Servicios."
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Écrire par WhatsApp au +351 929 261 385"
+            >
+              <span class="whatsapp-symbol" aria-hidden="true">◔</span>EUROPA
+              <span class="whatsapp-number">+351 929 261 385</span>
+            </a>
+
+          </div>
+        </section>
+
+        <!-- NOTE -->
+        <div class="note">
+          Puedes escribir a la dirección o al número que prefieras: cada botón
+          abre directamente un nuevo mensaje.<br />
+          <strong>NOTA:</strong> Simplemente diga que está aquí para obtener
+          más información.
+        </div>
+      </section>
+    </main>
+
+    <!-- PIED DE PAGE -->
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <strong>Fundación Mendez Servicios</strong>
+        <span>Contigo, estés donde estés.</span>
+      </div>
+      <nav class="footer-nav" aria-label="Información y navegación">
+        <a href="Calculator/index.html">Simulador de crédito</a>
+        <a href="sobre-nosotros.html">Sobre nosotros</a>
+        <a href="politica-privacidad.html">Política de privacidad</a>
+      </nav>
+      <div class="social-links footer-social" aria-label="Síguenos en redes sociales">
+        <a class="social-link" href="https://www.tiktok.com/@serviciosmendez?_r=1&amp;_t=ZS-9C1mJPHSMza" target="_blank" rel="noopener noreferrer" aria-label="TikTok de Fundación Mendez Servicios" title="TikTok">
+          <svg class="social-icon" aria-hidden="true"><use href="#social-tiktok"></use></svg>
+        </a>
+        <a class="social-link" href="https://www.instagram.com/josefmspineda?gwpx=MWhpMDE2dnpoaHQz" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Fundación Mendez Servicios" title="Instagram">
+          <svg class="social-icon" aria-hidden="true"><use href="#social-instagram"></use></svg>
+        </a>
+        <a class="social-link" href="https://www.facebook.com/share/1A52TqNSQE/" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Fundación Mendez Servicios" title="Facebook">
+          <svg class="social-icon" aria-hidden="true"><use href="#social-facebook"></use></svg>
+        </a>
+      </div>
+    </footer>
+
+  </div>
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+    <symbol id="social-tiktok" viewBox="0 0 24 24">
+      <path fill="#25F4EE" d="M19.6 6.7a4.8 4.8 0 0 1-3.2-4.5h-3.7v13.2a2.8 2.8 0 1 1-2.8-2.8c.4 0 .7 0 1 .2V9a7 7 0 1 0 5.5 6.8V9.1a8.4 8.4 0 0 0 4.9 1.6V7a5 5 0 0 1-1.7-.3z" transform="translate(-1 1)" />
+      <path fill="#FE2C55" d="M19.6 6.7a4.8 4.8 0 0 1-3.2-4.5h-3.7v13.2a2.8 2.8 0 1 1-2.8-2.8c.4 0 .7 0 1 .2V9a7 7 0 1 0 5.5 6.8V9.1a8.4 8.4 0 0 0 4.9 1.6V7a5 5 0 0 1-1.7-.3z" transform="translate(1 -0.5)" />
+      <path fill="currentColor" d="M19.6 6.7a4.8 4.8 0 0 1-3.2-4.5h-3.7v13.2a2.8 2.8 0 1 1-2.8-2.8c.4 0 .7 0 1 .2V9a7 7 0 1 0 5.5 6.8V9.1a8.4 8.4 0 0 0 4.9 1.6V7a5 5 0 0 1-1.7-.3z" />
+    </symbol>
+    <symbol id="social-instagram" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" />
+      <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2" />
+      <circle cx="17.5" cy="6.8" r="1.2" fill="currentColor" />
+    </symbol>
+    <symbol id="social-facebook" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.3v3h2.8v8z" />
+    </symbol>
+  </svg>
+</body>
+</html>
